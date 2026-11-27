@@ -4,7 +4,8 @@ from login import tela_login
 from home import tela_home
 from produtos import tela_produtos
 from cadastro import tela_cadastro
-
+from clientes import tela_clientes
+from pedidos import tela_pedidos
 
 st.set_page_config(
     page_title="V’ÉST - Sistema de Gestão",
@@ -74,10 +75,10 @@ else:
         tela_produtos()
 
     elif st.session_state["pagina"] == "Clientes":
-        st.title("Clientes")
+        tela_clientes()
 
     elif st.session_state["pagina"] == "Pedidos":
-        st.title("Pedidos")
+        tela_pedidos()
 
     elif st.session_state["pagina"] == "Cadastrar":
         tela_cadastro()
