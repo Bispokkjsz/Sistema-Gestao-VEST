@@ -177,7 +177,8 @@ incluindo a interface, o banco de dados, as funcionalidades
 e a implementação das regras de negócio.
 
 GitHub: [Bispokkjsz](https://github.com/Bispokkjsz)
-GitHub do projeto: (Projeto VÉST][https://github.com/gabrielmpc-lab/projeto-integrado)
+
+GitHub do projeto: [Projeto VÉST](https://github.com/gabrielmpc-lab/projeto-integrado)
 
 ## Informações do projeto
 
